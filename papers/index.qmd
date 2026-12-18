@@ -195,6 +195,16 @@ For the most up-to-date list, see my <a href="https://www.dropbox.com/scl/fo/ghr
 ### Peer-Reviewed Articles {.sub-heading}
 
 ```{=html}
+<div class="pub-entry" id="elsa">
+  <div class="pub-year">2027</div>
+  <div class="pub-body">
+    <div class="pub-title">ELSA: Evaluating Localization of Social Activities in Urban Streets</div>
+    <div class="pub-authors">Hosseini, M., Cipriano, M., Eslami, S., Hodczak, D., <strong>Liu, L.</strong>, Sevtsuk, A., &amp; de Melo, G.</div>
+    <div class="pub-venue">Accepted to <em>ICLR 2027</em>.</div>
+    <div class="pub-links"><a href="https://doi.org/10.48550/arxiv.2406.01551">arXiv</a></div>
+  </div>
+</div>
+
 <div class="pub-entry" id="mingle">
   <div class="pub-year">2026</div>
   <div class="pub-body">
@@ -350,7 +360,7 @@ For the most up-to-date list, see my <a href="https://www.dropbox.com/scl/fo/ghr
 </div>
 ```
 
-### Manuscripts Under Review {.sub-heading}
+### Submitted Manuscripts {#manuscripts-under-review .sub-heading}
 
 ```{=html}
 <div class="pub-entry" id="seen-but-not-felt">
@@ -369,6 +379,16 @@ For the most up-to-date list, see my <a href="https://www.dropbox.com/scl/fo/ghr
     <div class="pub-authors"><strong>Liu, L.</strong>, &amp; Sevtsuk, A.</div>
     <div class="pub-venue"><span class="pub-badge badge-review">Under Review</span> Preprint available on arXiv; under review at <em>Computers, Environment and Urban Systems</em>.</div>
     <div class="pub-links"><a href="https://arxiv.org/abs/2609.28476">arXiv</a><a href="../projects/seeing_hai/">Dissertation Project</a></div>
+  </div>
+</div>
+
+<div class="pub-entry" id="sidewalk-moments">
+  <div class="pub-year">2026</div>
+  <div class="pub-body">
+    <div class="pub-title">Sidewalk Moments: Rethinking visual representations of urban walking experience</div>
+    <div class="pub-authors"><strong>Liu, L.</strong>, Tan, F., &amp; Duarte, F.</div>
+    <div class="pub-venue"><span class="pub-badge badge-review">Submitted</span> <em>npj Urban Sustainability</em>.</div>
+    <div class="pub-links"><a href="https://arxiv.org/abs/2607.20903">Earlier arXiv preprint</a><a href="../projects/sidewalk_moments/">Project</a></div>
   </div>
 </div>
 ```
@@ -397,15 +417,6 @@ For the most up-to-date list, see my <a href="https://www.dropbox.com/scl/fo/ghr
   </div>
 </div>
 
-<div class="pub-entry" id="sidewalk-moments">
-  <div class="pub-year">2026</div>
-  <div class="pub-body">
-    <div class="pub-title">Sidewalk Moments: Are Richer Representations Always More Human-Aligned? Evidence from City-Walk Videos</div>
-    <div class="pub-authors"><strong>Liu, L.</strong>, Tan, F., &amp; Duarte, F.</div>
-    <div class="pub-venue"><span class="pub-badge badge-prep">Preparing for submission</span></div>
-    <div class="pub-links"><a href="https://arxiv.org/abs/2607.20903">arXiv</a><a href="../projects/sidewalk_moments/">Project</a></div>
-  </div>
-</div>
 <div class="pub-entry" id="walkocc">
   <div class="pub-year">2026</div>
   <div class="pub-body">
@@ -446,16 +457,6 @@ For the most up-to-date list, see my <a href="https://www.dropbox.com/scl/fo/ghr
     <div class="pub-authors"><strong>Liu, L.</strong>, Gao, X., Gao, Q., &amp; Piramuthu, R.</div>
     <div class="pub-venue"><span class="pub-badge badge-tech">Technical Report</span> Applied Scientist PhD Internship, Amazon AGI, Sunnyvale, CA.</div>
     <div class="pub-links"><a href="https://www.dropbox.com/scl/fi/6idfzeoj59iff4g8wxi69/liu-liu_2.pdf?rlkey=orjuocbjjipuzqjjg6d8ys7yu&st=f6ah28z6&dl=0">Manuscript</a></div>
-  </div>
-</div>
-
-<div class="pub-entry">
-  <div class="pub-year">2024</div>
-  <div class="pub-body">
-    <div class="pub-title">ELSA: Evaluating Localization of Social Activities in Urban Streets</div>
-    <div class="pub-authors">Hosseini, M., Cipriano, M., Eslami, S., Hodczak, D., <strong>Liu, L.</strong>, Sevtsuk, A., &amp; de Melo, G.</div>
-    <div class="pub-venue"><em>arXiv</em> preprint.</div>
-    <div class="pub-links"><a href="https://doi.org/10.48550/arxiv.2406.01551">arXiv</a></div>
   </div>
 </div>
 

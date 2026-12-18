@@ -1,6 +1,6 @@
 ---
 title: "Sidewalk Moments"
-subtitle: "Human-aligned representations of city-walk videos"
+subtitle: "Rethinking visual representations of urban walking experience"
 description: "An independent multimodal study comparing video, temporally averaged images, audio, and text as representations of urban engagement."
 date: "Jul 2026"
 date-format: "MMM, YYYY"
@@ -43,7 +43,7 @@ format:
 ## Research context
 
 **Independent research on urban visual experience**<br>
-**My role:** Study lead, with Freya Huying Tan and Fábio Duarte. The [manuscript is being prepared for submission](../../papers/#sidewalk-moments), with a [preprint available](https://arxiv.org/abs/2607.20903). This strand complements my research on the measurement of public life by testing how different representations relate to human judgments.
+**My role:** Study lead, with Freya Huying Tan and Fábio Duarte. The [manuscript](../../papers/#sidewalk-moments) was submitted to *npj Urban Sustainability*. This strand complements my research on the measurement of public life by testing how different representations relate to human judgments.
 :::
 
 # Research question
@@ -75,6 +75,6 @@ These results make representation a substantive choice in urban research: it det
 
 # Paper and presentation
 
-> Liu, L., Tan, F. H., & Duarte, F. (2026). "Sidewalk Moments: Are Richer Representations Always More Human-Aligned? Evidence from City-Walk Videos." Preparing for submission. [arXiv](https://arxiv.org/abs/2607.20903)
+> Liu, L., Tan, F. H., & Duarte, F. (2026). “Sidewalk Moments: Rethinking visual representations of urban walking experience.” Submitted to *npj Urban Sustainability*. [Earlier arXiv preprint](https://arxiv.org/abs/2607.20903)
 
 [Publication entry](../../papers/#sidewalk-moments). The work was presented at the **2026 Annual Meeting of the American Association of Geographers** in San Francisco. [Presentation materials](../../presentations/#sidewalk-moments-are-richer-representations-always-more-human-aligned-evidence-from-city-walk-videos)
