@@ -183,7 +183,7 @@ window.Quarto = {
   <div class="quarto-title-banner page-columns page-full">
     <div class="quarto-title column-page-left">
       <h1 class="title">Sidewalk Ballet</h1>
-            <p class="subtitle lead"><span class="project-tagline">Measuring and mapping how people group and stay on sidewalks through street-level imagery</span><span class="former-project-title"><strong><em>Formerly titled: Seeing HAI: Human Activities and Interactions on Sidewalks and Pedestrian Spaces through VLMs</em></strong></span></p>
+            <p class="subtitle lead"><span class="project-tagline">Measuring and mapping grouping and lingering on sidewalks through street-level imagery</span><span class="former-project-title"><strong><em>Formerly titled: Seeing HAI: Human Activities and Interactions on Sidewalks and Pedestrian Spaces through VLMs</em></strong></span></p>
                                 <div class="quarto-categories">
                 <div class="quarto-category">Independent Research</div>
                 <div class="quarto-category">Urban AI</div>
@@ -260,7 +260,7 @@ window.Quarto = {
 </div>
 </div>
 <p><span id="research-question" class="anchor-alias" aria-hidden="true"></span></p>
-<p>This project measures how people use sidewalks: who is moving or staying, who is together, and what they are doing. My MIT dissertation uses street-level images and vision-language models to extend close observation of public life across streets and cities. It asks what pedestrian counts miss when equally busy sidewalks support different activities and forms of social presence. The measures describe what is visible at the moment an image was captured.</p>
+<p>This project measures who is moving or lingering on sidewalks, who is together, and what people are doing. My MIT dissertation uses street-level images and vision-language models to extend close observation of public life across streets and cities. It asks what pedestrian counts miss when equally busy sidewalks support different activities and forms of social presence. The measures describe what is visible at the moment an image was captured.</p>
 <section id="count-vs-grouping" class="level1">
 <h1>Same count, different public life</h1>
 <p>Each pair below has nearly the same number of people, but shows very different forms of sidewalk social life.</p>
@@ -449,7 +449,7 @@ window.Quarto = {
 </section>
 <section id="build-interpretable-measures" class="level2">
 <h2 class="anchored" data-anchor-id="build-interpretable-measures">Build interpretable measures</h2>
-<p>Grouping and dwelling summarize two aspects of the scenes shown above. Each person receives a grouping weight <span class="math inline">\(\alpha\)</span>: <strong>1 when alone, 2 in a pair, and 3 in a group of three or more</strong>. A dwelling weight <span class="math inline">\(\beta\)</span> is <strong>3 for a stationary, seated person who is not riding; 2 for a stationary, non-seated person; and 1 otherwise</strong>.</p>
+<p>Grouping and lingering summarize two aspects of the scenes shown above. The grouping weight <span class="math inline">\(\alpha\)</span> is <strong>1 when alone, 2 in a pair, and 3 in a group of three or more</strong>. The posture and locomotion weight <span class="math inline">\(\beta\)</span> is <strong>3 for a stationary, seated person who is not riding, 2 for a stationary, non-seated person, and 1 otherwise</strong>.</p>
 <div class="measurement-table" tabindex="0" role="region" aria-label="Definitions of the three sidewalk activity indices">
 <table class="caption-top table">
 <colgroup>
@@ -473,12 +473,12 @@ window.Quarto = {
 <tr class="even">
 <td>Weighted Dwelling Index (WDI)</td>
 <td><span class="math inline">\(\frac{1}{N}\sum_{i=1}^{N}\beta_{s(i)}\)</span></td>
-<td>Observable dwelling posture</td>
+<td>Visible cues associated with lingering</td>
 </tr>
 <tr class="odd">
 <td>Social Dwelling Index (SDI)</td>
 <td><span class="math inline">\(\frac{1}{N}\sum_{i=1}^{N}\alpha_{g(i)}\beta_{s(i)}\)</span></td>
-<td>Grouping and dwelling combined for each person</td>
+<td>Grouping and lingering cues combined for each person</td>
 </tr>
 </tbody>
 </table>
@@ -516,14 +516,14 @@ An intersection panorama and the corresponding collection of intersection locati
 </section>
 <section id="findings-what-kinds-of-streets-support-social-life-in-progress" class="level1">
 <h1>What counts miss in New York City</h1>
-<p>Applying the framework to <strong>102,514 New York City sideviews</strong> makes the distinction in the opening examples visible across the city: pedestrian count and SDI have a weak image-level correlation (<strong>r = 0.168</strong>). Mapping their standardized difference shows where relatively high counts coincide with less grouping and dwelling, and where the reverse occurs.</p>
+<p>Across <strong>102,514 New York City sideviews</strong>, pedestrian count and SDI have a weak image-level correlation (<strong>r = 0.168</strong>). Mapping their standardized difference shows where relatively high counts coincide with less grouping and lingering, and where the reverse occurs.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><a href="nyc_decoupling_map.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Standardized differences between pedestrian count and SDI in New York City. Blue areas have relatively higher counts than SDI; red areas have relatively higher SDI than counts."><img src="nyc_decoupling_map.jpg" class="img-fluid figure-img" loading="lazy" alt="New York City map comparing standardized pedestrian count with the Social Dwelling Index; blue indicates relatively higher counts and red relatively higher SDI."></a></p>
 <figcaption>Standardized differences between pedestrian count and SDI in New York City. Blue areas have relatively higher counts than SDI; red areas have relatively higher SDI than counts.</figcaption>
 </figure>
 </div>
-<p>This motivates the dissertation’s ongoing <strong>Findings</strong> study: which street environments are associated with grouping and dwelling, alongside foot traffic? Preliminary block-frontage models examine sociodemographic context, street design, and land use. Factors associated with higher counts are not consistently associated with more grouping or dwelling. This work remains in progress; the associations are descriptive and sensitive to imagery coverage, model uncertainty, and spatial dependence.</p>
+<p>The dissertation’s ongoing <strong>Findings</strong> study asks which street environments are associated with grouping and lingering alongside foot traffic. Preliminary block-frontage models examine sociodemographic context, street design, and land use. Factors associated with higher counts are not consistently associated with more grouping or lingering. These descriptive associations are sensitive to imagery coverage, model uncertainty, and spatial dependence.</p>
 </section>
 <section id="data-stay-together-496-u.s.-cities" class="level1">
 <h1>From one city to 496</h1>
@@ -549,11 +549,11 @@ From one city to a national corpus: imagery coverage at national and city scales
 </section>
 <section id="build-a-research-resource-with-explicit-limits" class="level2">
 <h2 class="anchored" data-anchor-id="build-a-research-resource-with-explicit-limits">Build a research resource with explicit limits</h2>
-<p>The national maps summarize grouping and dwelling where the imagery supports measurement. People were detected on <strong>430,984 frontages (11.6%)</strong>; grouping and dwelling are undefined on the rest. The median frontage has one view. Coverage is opportunistic, and the national sample has not received an independent annotation audit, so these records support research on observed configurations rather than validated rankings of places.</p>
+<p>The national maps summarize grouping and lingering where the imagery supports measurement. Both measures are available for the <strong>430,984 frontages (11.6%)</strong> where people were detected. The median frontage has one view. Coverage is opportunistic, and the national sample has not received an independent annotation audit, so these records support research on observed configurations rather than validated rankings of places.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="stay_together_atlas.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5" title="National patterns in grouping and dwelling across 6,066 measurable 2-km grid cells in 472 cities, with grouping shown within twelve selected cities. The full dataset covers 496 cities."><img src="stay_together_atlas.png" class="img-fluid figure-img" loading="lazy" alt="National maps of grouping and dwelling across measurable 2-kilometer grid cells, with detailed grouping maps for twelve selected cities."></a></p>
-<figcaption>National patterns in grouping and dwelling across 6,066 measurable 2-km grid cells in 472 cities, with grouping shown within twelve selected cities. The full dataset covers 496 cities.</figcaption>
+<p><a href="stay_together_atlas.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5" title="National patterns in grouping and lingering across 6,066 measurable 2-km grid cells in 472 cities, with grouping shown within twelve selected cities. The full dataset covers 496 cities."><img src="stay_together_atlas.png" class="img-fluid figure-img" loading="lazy" alt="National maps of grouping and lingering across measurable 2-kilometer grid cells, with detailed grouping maps for twelve selected cities."></a></p>
+<figcaption>National patterns in grouping and lingering across 6,066 measurable 2-km grid cells in 472 cities, with grouping shown within twelve selected cities. The full dataset covers 496 cities.</figcaption>
 </figure>
 </div>
 <p>The panel is assembled and in use. <strong>Derived tables, schemas, and documentation are being prepared for public release</strong>; source imagery will not be redistributed.</p>
